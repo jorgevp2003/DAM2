@@ -26,8 +26,8 @@ class HolaFragment : Fragment(){
 
         //EstiloBackground
         val fondo = GradientDrawable()
-        fondo.setColor(Color.parseColor("#E53935"))
-        fondo.setStroke(dp(3), Color.parseColor("#E53935"))
+        fondo.setColor(Color.parseColor("#FFFFFF"))
+        fondo.setStroke(dp(3), Color.parseColor("#FFFFFF"))
         fondo.cornerRadius = dp(16).toFloat()
 
         val caja = FrameLayout(requireContext())
